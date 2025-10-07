@@ -16,15 +16,15 @@
       const container = document.getElementById("root");
       const root = ReactDOM.createRoot(container);
 
-      function Header(props) {
-        return <h1>Hello, {props.author}👌</h1>;
+      function Header({ name }) {
+        return <h1>Hello, {name ? name : "Stranger"}👌</h1>;
       }
 
       function HomePage() {
         return (
           <div>
-            <Header author="Rifky" />
-            <Header author="Mas Anjayas" />
+            <Header name="Rifky" />
+            <Header />
           </div>
         );
       }
