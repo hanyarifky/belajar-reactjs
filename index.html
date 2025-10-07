@@ -16,6 +16,22 @@
       const container = document.getElementById("root");
       const root = ReactDOM.createRoot(container);
 
+      const students = [
+        "Muhammad Rifky Ramadhani",
+        "Lionel Messi",
+        "Cristiano Ronaldo",
+      ];
+
+      function NameList() {
+        return (
+          <ul>
+            {students.map((student) => (
+              <li>{student}</li>
+            ))}
+          </ul>
+        );
+      }
+
       function Header({ name }) {
         return <h1>Hello, {name ? name : "Stranger"}👌</h1>;
       }
@@ -24,7 +40,7 @@
         return (
           <div>
             <Header name="Rifky" />
-            <Header />
+            <NameList />
           </div>
         );
       }
