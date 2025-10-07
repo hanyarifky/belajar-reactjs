@@ -17,16 +17,16 @@
       const root = ReactDOM.createRoot(container);
 
       const students = [
-        "Muhammad Rifky Ramadhani",
-        "Lionel Messi",
-        "Cristiano Ronaldo",
+        { id: 1, name: "Muhammad Rifky Ramadhani" },
+        { id: 2, name: "Lionel Messi" },
+        { id: 3, name: "Cristiano Ronaldo" },
       ];
 
       function NameList() {
         return (
           <ul>
             {students.map((student) => (
-              <li>{student}</li>
+              <li key={student.id}>{student.name}</li>
             ))}
           </ul>
         );
